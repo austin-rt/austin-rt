@@ -24,6 +24,18 @@ After a successful tenure in the film industry, I am further cultivating my curi
 
 ## Projects
 
+### [Skips](https://joinskips.com)
+
+<a href="https://joinskips.com"><img src="src/assets/projects/skips.webp" width="600" alt="Skips screenshot" /></a>
+
+**No-appointment primary care, by chat.**
+
+Chat with a US-licensed provider the same day, no insurance needed, and send prescriptions and lab orders wherever you choose. As co-owner I lead the technology: the member app (one Expo codebase for web, iOS and Android), the staff app, the marketing site, billing, and the automation behind them.
+
+Built with Expo · React Native · TypeScript · Tailwind CSS · Astro · Stripe · n8n · AWS · Cloudflare · Docker · Playwright
+
+[![Website](https://img.shields.io/badge/Website-2F3E46?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjAiIHZpZXdCb3g9IjAgMCAxNiAxNiIgY29sb3I9IiNmZmYiIHN0eWxlPSJjb2xvcjojZmZmIiBoZWlnaHQ9IjFlbSIgd2lkdGg9IjFlbSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMCA4YTggOCAwIDEgMSAxNiAwQTggOCAwIDAgMSAwIDhtNy41LTYuOTIzYy0uNjcuMjA0LTEuMzM1LjgyLTEuODg3IDEuODU1QTggOCAwIDAgMCA1LjE0NSA0SDcuNXpNNC4wOSA0YTkuMyA5LjMgMCAwIDEgLjY0LTEuNTM5IDcgNyAwIDAgMSAuNTk3LS45MzNBNy4wMyA3LjAzIDAgMCAwIDIuMjU1IDR6bS0uNTgyIDMuNWMuMDMtLjg3Ny4xMzgtMS43MTguMzEyLTIuNUgxLjY3NGE3IDcgMCAwIDAtLjY1NiAyLjV6TTQuODQ3IDVhMTIuNSAxMi41IDAgMCAwLS4zMzggMi41SDcuNVY1ek04LjUgNXYyLjVoMi45OWExMi41IDEyLjUgMCAwIDAtLjMzNy0yLjV6TTQuNTEgOC41YTEyLjUgMTIuNSAwIDAgMCAuMzM3IDIuNUg3LjVWOC41em0zLjk5IDBWMTFoMi42NTNjLjE4Ny0uNzY1LjMwNi0xLjYwOC4zMzgtMi41ek01LjE0NSAxMnEuMjA4LjU4LjQ2OCAxLjA2OGMuNTUyIDEuMDM1IDEuMjE4IDEuNjUgMS44ODcgMS44NTVWMTJ6bS4xODIgMi40NzJhNyA3IDAgMCAxLS41OTctLjkzM0E5LjMgOS4zIDAgMCAxIDQuMDkgMTJIMi4yNTVhNyA3IDAgMCAwIDMuMDcyIDIuNDcyTTMuODIgMTFhMTMuNyAxMy43IDAgMCAxLS4zMTItMi41aC0yLjQ5Yy4wNjIuODkuMjkxIDEuNzMzLjY1NiAyLjV6bTYuODUzIDMuNDcyQTcgNyAwIDAgMCAxMy43NDUgMTJIMTEuOTFhOS4zIDkuMyAwIDAgMS0uNjQgMS41MzkgNyA3IDAgMCAxLS41OTcuOTMzTTguNSAxMnYyLjkyM2MuNjctLjIwNCAxLjMzNS0uODIgMS44ODctMS44NTVxLjI2LS40ODcuNDY4LTEuMDY4em0zLjY4LTFoMi4xNDZjLjM2NS0uNzY3LjU5NC0xLjYxLjY1Ni0yLjVoLTIuNDlhMTMuNyAxMy43IDAgMCAxLS4zMTIgMi41bTIuODAyLTMuNWE3IDcgMCAwIDAtLjY1Ni0yLjVIMTIuMThjLjE3NC43ODIuMjgyIDEuNjIzLjMxMiAyLjV6TTExLjI3IDIuNDYxYy4yNDcuNDY0LjQ2Mi45OC42NCAxLjUzOWgxLjgzNWE3IDcgMCAwIDAtMy4wNzItMi40NzJjLjIxOC4yODQuNDE4LjU5OC41OTcuOTMzTTEwLjg1NSA0YTggOCAwIDAgMC0uNDY4LTEuMDY4QzkuODM1IDEuODk3IDkuMTcgMS4yODIgOC41IDEuMDc3VjR6Ij48L3BhdGg%2BPC9zdmc%2B)](https://joinskips.com)
+
 ### [Crapple Maps](https://apps.apple.com/us/app/crapple-maps/id6795301489)
 
 <a href="https://apps.apple.com/us/app/crapple-maps/id6795301489"><img src="src/assets/projects/crapple-maps.webp" width="600" alt="Crapple Maps screenshot" /></a>
