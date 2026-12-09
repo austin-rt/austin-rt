@@ -3,6 +3,7 @@ import blueSkies from "../assets/projects/blue-skies.webp";
 import crappleMaps from "../assets/projects/crapple-maps.webp";
 import endsTo from "../assets/projects/ends-to.webp";
 import pictureFrame from "../assets/projects/picture-frame.webp";
+import skips from "../assets/projects/skips.webp";
 import slimer from "../assets/projects/slimer.webp";
 import stayPuftForms from "../assets/projects/stay-puft-forms.webp";
 import whoClinches from "../assets/projects/who-clinches.webp";
@@ -18,6 +19,31 @@ import whoClinches from "../assets/projects/who-clinches.webp";
 //   image:    optional; the card falls back to a stack-icon tile without it
 //   featured: true renders the wide two-column card
 export const projects = [
+  {
+    slug: "skips",
+    name: "Skips",
+    tagline: "No-appointment primary care, by chat.",
+    description:
+      "Chat with a US-licensed provider the same day, no insurance needed, and send prescriptions and lab orders wherever you choose. As co-owner I lead the technology: the member app (one Expo codebase for web, iOS and Android), the staff app, the marketing site, billing, and the automation behind them.",
+    status: "live",
+    year: "2026",
+    links: [{ type: "web", href: "https://joinskips.com" }],
+    stack: [
+      "expo",
+      "react-native",
+      "typescript",
+      "tailwind",
+      "astro",
+      "stripe",
+      "n8n",
+      "aws",
+      "cloudflare",
+      "docker",
+      "playwright",
+    ],
+    image: skips,
+    featured: true,
+  },
   {
     slug: "crapple-maps",
     name: "Crapple Maps",
