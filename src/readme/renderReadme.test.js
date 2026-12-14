@@ -1,5 +1,5 @@
 import { PR_LABEL, PR_STATE } from "../data/contributionStatus";
-import { FORK_LABEL, renderReadme } from "./renderReadme";
+import { FORK_LABEL, REPO_LABEL, renderReadme } from "./renderReadme";
 
 const project = (overrides = {}) => ({
   name: "Thing",
@@ -100,5 +100,13 @@ describe("renderReadme", () => {
     expect(readme).toContain(`[![${FORK_LABEL}](unknown:${FORK_LABEL})](${href})`);
     expect(readme).toContain('src="https://opengraph.githubassets.com/fork/me/fork"');
     expect(readme).not.toContain("pull/undefined");
+  });
+
+  it("shows a repository with the repo's preview and a repository badge linked to the repo", () => {
+    const href = "https://github.com/me/tool";
+    const readme = render({ cards: [card({ href, repo: "me/tool", number: undefined })] });
+    expect(readme).toContain(`[![${REPO_LABEL}](unknown:${REPO_LABEL})](${href})`);
+    expect(readme).toContain('src="https://opengraph.githubassets.com/repo/me/tool"');
+    expect(readme).toContain('alt="me/tool repository"');
   });
 });

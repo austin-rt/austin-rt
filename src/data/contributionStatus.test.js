@@ -22,7 +22,7 @@ const pull = ({ repo = "owner/repo", number = 7, state = "open", draft = false, 
 const entry = (href = "https://github.com/owner/repo/pull/7") => ({ name: "Name", href });
 
 describe("openSource.json", () => {
-  it.each(contributions.map((c) => [c.name, c.href]))("%s links to a pull request or a fork's branch", (_, href) => {
+  it.each(contributions.map((c) => [c.name, c.href]))("%s links to a pull request, a fork's branch or a repository", (_, href) => {
     expect(() => parseLink(href)).not.toThrow();
   });
 });
@@ -42,7 +42,11 @@ describe("parseLink", () => {
     });
   });
 
-  it("rejects a link that is neither a pull request nor a branch", () => {
+  it("reads the repo from a repository link", () => {
+    expect(parseLink("https://github.com/austin-rt/resume-agent")).toEqual({ repo: "austin-rt/resume-agent" });
+  });
+
+  it("rejects a GitHub link that is not a pull request, branch or repository", () => {
     expect(() => parseLink("https://github.com/owner/repo/issues/7")).toThrow("owner/repo/issues/7");
   });
 });
@@ -103,8 +107,14 @@ describe("searchQuery", () => {
     ).toBe(`is:pr author:${GITHUB_USER} repo:a/b repo:c/d`);
   });
 
-  it("leaves a fork's branch out, since it has no PR to look up", () => {
-    expect(searchQuery([entry("https://github.com/a/b/pull/1"), entry("https://github.com/me/fork/tree/feature/x")])).toBe(
+  it("leaves a fork's branch and a repository out, since neither has a PR to look up", () => {
+    expect(
+      searchQuery([
+        entry("https://github.com/a/b/pull/1"),
+        entry("https://github.com/me/fork/tree/feature/x"),
+        entry("https://github.com/me/tool"),
+      ]),
+    ).toBe(
       `is:pr author:${GITHUB_USER} repo:a/b`,
     );
   });

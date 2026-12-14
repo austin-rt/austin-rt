@@ -1,5 +1,12 @@
 [
   {
+    "name": "Resume Agent",
+    "product": "Claude Code Plugin",
+    "summary": "Tailors a resume to each job listing from a library of confirmed experience, with an MCP server for hybrid search and a separate agent that checks every line against its source.",
+    "language": "TypeScript",
+    "href": "https://github.com/austin-rt/resume-agent"
+  },
+  {
     "name": "Keeper.sh",
     "product": "Calendar Sync",
     "summary": "Per-calendar exclusion rules that keep events out of a sync by status (busy, free, tentative) or title keyword, the feature requested in upstream issue #42.",

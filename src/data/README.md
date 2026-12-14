@@ -40,7 +40,7 @@ it changed. `vercel.json` skips the Vercel build for a commit that only changes 
 
 ## Add an open source contribution
 
-Append an object to `openSource.json`. Order is display order.
+Add an object to `openSource.json`. Order is display order.
 
 - `name`: the product or company, shown as the card title (`Bitwarden`)
 - `product`: the part of it you worked on (`Browser Extension`)
@@ -48,7 +48,8 @@ Append an object to `openSource.json`. Order is display order.
 - `language`: the main language of the change
 - `href`: the pull request link, `https://github.com/owner/repo/pull/123`. When the PR closed without
   merging, the branch on your fork instead, `https://github.com/austin-rt/repo/tree/branch`: the card
-  then shows the fork, a Fork badge and no status
+  then shows the fork, a Fork badge and no status. For a project of your own, the repository,
+  `https://github.com/austin-rt/repo`: the card shows the repo, a Repository badge and no status
 
 The card shows the repo from `href`. On page load the site asks the GitHub search API for
 austin-rt's PRs in those repos (see `contributionStatus.js`) and gives each card its PR's status

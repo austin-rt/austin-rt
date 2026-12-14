@@ -33,13 +33,16 @@ export const formatMonth = (yyyyMm) => {
 const PULL_URL = /^https:\/\/github\.com\/([^/]+\/[^/]+)\/pull\/(\d+)$/;
 // Work whose PR closed without merging is linked by its branch on the fork.
 const BRANCH_URL = /^https:\/\/github\.com\/([^/]+\/[^/]+)\/tree\/(.+)$/;
+const REPO_URL = /^https:\/\/github\.com\/([^/]+\/[^/]+)$/;
 
 export const parseLink = (href) => {
   const pull = href.match(PULL_URL);
   if (pull) return { repo: pull[1], number: Number(pull[2]) };
   const branch = href.match(BRANCH_URL);
   if (branch) return { repo: branch[1], branch: branch[2] };
-  throw new Error(`Not a GitHub pull request or branch link: ${href}`);
+  const repo = href.match(REPO_URL);
+  if (repo) return { repo: repo[1] };
+  throw new Error(`Not a GitHub pull request, branch or repository link: ${href}`);
 };
 
 const repoOf = (item) =>

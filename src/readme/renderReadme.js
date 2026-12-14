@@ -50,24 +50,29 @@ const renderProjects = ({ sections, projects, ...labels }) => [
 
 export const FORK_LABEL = "Fork";
 
-// GitHub's social preview card for the PR, or for the fork when the card links
-// a branch. The first path segment only busts caches, so it carries the state
-// and the image refreshes when the PR merges.
-const previewImage = (card) =>
-  card.branch
-    ? `https://opengraph.githubassets.com/fork/${card.repo}`
-    : `https://opengraph.githubassets.com/${card.state ?? "pr"}/${card.repo}/pull/${card.number}`;
+export const REPO_LABEL = "Repository";
+
+// GitHub's social preview card for the PR, the fork when the card links a
+// branch, or the repo itself. The first path segment only busts caches, so a
+// PR's carries its state and the image refreshes when the PR merges.
+const previewImage = (card) => {
+  if (card.number) return `https://opengraph.githubassets.com/${card.state ?? "pr"}/${card.repo}/pull/${card.number}`;
+  return `https://opengraph.githubassets.com/${card.branch ? "fork" : "repo"}/${card.repo}`;
+};
+
+const kindLabel = (card) => (card.number ? "Pull Request" : card.branch ? FORK_LABEL : REPO_LABEL);
+
+const altText = (card) => {
+  if (card.number) return `${card.repo} pull request ${card.number}`;
+  return card.branch ? `${card.repo} branch ${card.branch}` : `${card.repo} repository`;
+};
 
 // badges.pr[state] turns a label into that state's badge. A PR card with no
 // state means GitHub couldn't be reached; it gets a plain "Pull Request" badge.
 const renderContribution = (card, badges) => {
-  const label = card.state
-    ? `${PR_LABEL[card.state]} ${formatMonth(card.date)}`
-    : card.branch
-      ? FORK_LABEL
-      : "Pull Request";
+  const label = card.state ? `${PR_LABEL[card.state]} ${formatMonth(card.date)}` : kindLabel(card);
   const status = badgeLink(label, badges.pr[card.state ?? "unknown"](label), card.href);
-  const alt = card.branch ? `${card.repo} branch ${card.branch}` : `${card.repo} pull request ${card.number}`;
+  const alt = altText(card);
   return [
     `### ${link(card.name, card.href)}`,
     "",
