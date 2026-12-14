@@ -134,6 +134,18 @@ Built with HTML · CSS · TypeScript · GitHub Pages
 
 ## Open Source
 
+### [Resume Agent](https://github.com/austin-rt/resume-agent)
+
+<a href="https://github.com/austin-rt/resume-agent"><img src="https://opengraph.githubassets.com/repo/austin-rt/resume-agent" width="600" alt="austin-rt/resume-agent repository" /></a>
+
+**Claude Code Plugin**
+
+Tailors a resume to each job listing from a library of confirmed experience, with an MCP server for hybrid search and a separate agent that checks every line against its source.
+
+Built in TypeScript · `austin-rt/resume-agent`
+
+[![Repository](https://img.shields.io/badge/Repository-444D56?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjAiIHZpZXdCb3g9IjAgMCAyNCAyNCIgY29sb3I9IiNmZmYiIHN0eWxlPSJjb2xvcjojZmZmIiBoZWlnaHQ9IjFlbSIgd2lkdGg9IjFlbSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTYgMTkuMjVhMy4yNSAzLjI1IDAgMSAxIDYuNSAwIDMuMjUgMy4yNSAwIDAgMS02LjUgMFptLTE0LjUgMGEzLjI1IDMuMjUgMCAxIDEgNi41IDAgMy4yNSAzLjI1IDAgMCAxLTYuNSAwWm0wLTE0LjVhMy4yNSAzLjI1IDAgMSAxIDYuNSAwIDMuMjUgMy4yNSAwIDAgMS02LjUgMFpNNC43NSAzYTEuNzUgMS43NSAwIDEgMCAuMDAxIDMuNTAxQTEuNzUgMS43NSAwIDAgMCA0Ljc1IDNabTAgMTQuNWExLjc1IDEuNzUgMCAxIDAgLjAwMSAzLjUwMUExLjc1IDEuNzUgMCAwIDAgNC43NSAxNy41Wm0xNC41IDBhMS43NSAxLjc1IDAgMSAwIC4wMDEgMy41MDEgMS43NSAxLjc1IDAgMCAwLS4wMDEtMy41MDFaIj48L3BhdGg%2BPHBhdGggZD0iTTEzLjQwNSAxLjcyYS43NS43NSAwIDAgMSAwIDEuMDZMMTIuMTg1IDRoNC4wNjVBMy43NSAzLjc1IDAgMCAxIDIwIDcuNzV2OC43NWEuNzUuNzUgMCAwIDEtMS41IDBWNy43NWEyLjI1IDIuMjUgMCAwIDAtMi4yNS0yLjI1aC00LjA2NGwxLjIyIDEuMjJhLjc1Ljc1IDAgMCAxLTEuMDYxIDEuMDZsLTIuNS0yLjVhLjc1Ljc1IDAgMCAxIDAtMS4wNmwyLjUtMi41YS43NS43NSAwIDAgMSAxLjA2IDBaTTQuNzUgNy4yNUEuNzUuNzUgMCAwIDEgNS41IDh2OEEuNzUuNzUgMCAwIDEgNCAxNlY4YS43NS43NSAwIDAgMSAuNzUtLjc1WiI%2BPC9wYXRoPjwvc3ZnPg%3D%3D)](https://github.com/austin-rt/resume-agent)
+
 ### [Keeper.sh](https://github.com/ridafkih/keeper.sh/pull/1033)
 
 <a href="https://github.com/ridafkih/keeper.sh/pull/1033"><img src="https://opengraph.githubassets.com/merged/ridafkih/keeper.sh/pull/1033" width="600" alt="ridafkih/keeper.sh pull request 1033" /></a>
