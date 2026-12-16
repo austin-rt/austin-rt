@@ -114,7 +114,7 @@ export const projects = [
     status: "live",
     year: "2026",
     links: [
-      { type: "web", href: "https://austin-rt.github.io/rundown/" },
+      { type: "web", href: "https://getrundown.app/" },
       { type: "repo", href: "https://github.com/austin-rt/rundown" },
     ],
     stack: ["javascript", "android", "java", "docker", "github-pages"],
