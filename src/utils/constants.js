@@ -22,8 +22,5 @@ export const STYLES = {
 };
 
 export const API = {
-  resumeExport:
-    "https://docs.google.com/document/d/1-zDNzVHm6cU_RbuZKNaCGMaCCzErdtVP5BcP9RhUuWA/export?format=pdf",
-  resumeView:
-    "https://docs.google.com/document/d/1-zDNzVHm6cU_RbuZKNaCGMaCCzErdtVP5BcP9RhUuWA/preview",
+  resumeExport: "/Austin-Taylor_Resume.pdf",
 };

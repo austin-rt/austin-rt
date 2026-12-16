@@ -75,7 +75,7 @@ const readme = renderReadme({
   linkLabels: labelsOf(linkTypes),
   badges,
   siteUrl: SITE_URL,
-  resumeUrl: API.resumeExport,
+  resumeUrl: new URL(API.resumeExport, SITE_URL).href,
 });
 
 await writeFile(fileURLToPath(new URL("../../README.md", import.meta.url)), readme);
