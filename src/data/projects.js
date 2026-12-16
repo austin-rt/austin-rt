@@ -3,6 +3,7 @@ import blueSkies from "../assets/projects/blue-skies.webp";
 import crappleMaps from "../assets/projects/crapple-maps.webp";
 import endsTo from "../assets/projects/ends-to.webp";
 import pictureFrame from "../assets/projects/picture-frame.webp";
+import rundown from "../assets/projects/rundown.webp";
 import skips from "../assets/projects/skips.webp";
 import slimer from "../assets/projects/slimer.webp";
 import stayPuftForms from "../assets/projects/stay-puft-forms.webp";
@@ -103,6 +104,21 @@ export const projects = [
     ],
     image: whoClinches,
     featured: true,
+  },
+  {
+    slug: "rundown",
+    name: "Rundown",
+    tagline: "All your calendars, synced into one view on any screen.",
+    description:
+      "Merges calendars from every service you use into one live schedule beside your to-dos, ready for any screen in your home or office.",
+    status: "live",
+    year: "2026",
+    links: [
+      { type: "web", href: "https://austin-rt.github.io/rundown/" },
+      { type: "repo", href: "https://github.com/austin-rt/rundown" },
+    ],
+    stack: ["javascript", "android", "java", "docker", "github-pages"],
+    image: rundown,
   },
   {
     slug: "ends-to",
