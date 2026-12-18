@@ -1,6 +1,5 @@
 import './Contact.css';
 import { useRef, useContext, useState } from 'react';
-import emailjs from 'emailjs-com';
 import { MdOutlineEmail } from 'react-icons/md';
 import { ImLinkedin } from 'react-icons/im';
 import { FiPhoneCall } from 'react-icons/fi';
@@ -14,34 +13,29 @@ const CONTACT_ICONS = {
 };
 
 const Contact = () => {
-  const [emailSent, setEmailSent] = useState(false);
+  const [status, setStatus] = useState('idle');
   const { contact } = useContext(RefContext);
 
   const form = useRef(null);
   const formFeedback = useRef(null);
 
-  const sendEmail = e => {
+  const sendEmail = async e => {
     e.preventDefault();
-
-    emailjs
-      .sendForm(
-        'service_faf1dzf',
-        'template_29aldcd',
-        form.current,
-        'c3BNf-OCrtQM_IBtB'
-      )
-      .then(
-        result => {
-          console.log(result.text);
-        },
-        error => {
-          console.log(error.text);
-        }
-      );
-
-    setEmailSent(true);
-    setTimeout(() => setEmailSent(false), 10000);
-    e.target.reset();
+    const formElement = e.target;
+    setStatus('sending');
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(Object.fromEntries(new FormData(formElement))),
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      formElement.reset();
+      setStatus('sent');
+      setTimeout(() => setStatus('idle'), 10000);
+    } catch {
+      setStatus('failed');
+    }
   };
 
   return (
@@ -98,17 +92,21 @@ const Contact = () => {
           <button
             type='submit'
             className='btn btn-primary form__btn'
+            disabled={status === 'sending'}
           >
-            {emailSent ? 'Send Another' : 'Send'}
+            {status === 'sending' ? 'Sending' : status === 'sent' ? 'Send Another' : 'Send'}
           </button>
         </form>
       </div>
       <div className='form-feedback-container'>
         <h5
-          className={`form-feedback ${emailSent ? '' : 'hidden'}`}
+          className={`form-feedback ${status === 'sent' || status === 'failed' ? '' : 'hidden'}`}
           ref={formFeedback}
+          role='status'
         >
-          Thanks for reaching out! I'll get back to you as soon as I can!
+          {status === 'failed'
+            ? "Sorry, that didn't send. Please email me instead."
+            : "Thanks for reaching out! I'll get back to you as soon as I can!"}
         </h5>
       </div>
     </section>
